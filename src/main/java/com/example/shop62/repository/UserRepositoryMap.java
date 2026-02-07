@@ -1,7 +1,7 @@
-package repository;
+package com.example.shop62.repository;
 
-import model.Role;
-import model.User;
+import com.example.shop62.model.Role;
+import com.example.shop62.model.User;
 
 import java.time.LocalDateTime;
 import java.util.HashMap;
@@ -88,4 +88,5 @@ public class UserRepositoryMap implements UserRepository {
         return memoryStorage.remove(id);
     }
 }
+
 

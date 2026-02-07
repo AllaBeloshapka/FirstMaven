@@ -1,7 +1,6 @@
-package repository;
+package com.example.shop62.repository;
 
-import model.Product;
-import model.User;
+import com.example.shop62.model.Product;
 
 import java.util.HashMap;
 import java.util.List;
@@ -24,9 +23,6 @@ public class ProductRepositoryMap implements  ProductRepository{
         storage = new HashMap<>();
         currentId = 0;
 
-        save(new Product(null, "Хлеб", "Белый хлеб", 1.20));
-        save(new Product(null, "Молоко", "Молоко 2.5%", 0.99));
-        save(new Product(null, "Сыр", "Твёрдый сыр", 3.50));
 
     }
 

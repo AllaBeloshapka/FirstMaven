@@ -1,4 +1,4 @@
-package model;
+package com.example.shop62.model;
 
 /**
  * Класс, представляющий категорию товара.

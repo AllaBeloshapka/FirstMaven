@@ -1,6 +1,6 @@
-package repository;
+package com.example.shop62.repository;
 
-import model.User;
+import com.example.shop62.model.User;
 
 import java.util.List;
 
@@ -55,4 +55,5 @@ public interface UserRepository {
      */
     User delete(long id);
 }
+
 
