@@ -1,9 +1,9 @@
 package com.example.shop62.service;
 
 import com.example.shop62.model.SMS;
-import com.example.shop62.model.User;
+
 import com.example.shop62.repository.SMSRepository;
-import com.example.shop62.repository.UserRepository;
+
 import org.springframework.stereotype.Component;
 
 @Component
@@ -19,13 +19,10 @@ public class SMSService {
         this.smsRepository = smsRepository;
     }
 
+    //Просьба к репозиторию найти сообщение по id.
     public SMS findSMS(Long id) {
         return smsRepository.getById(id);
     }
 
-    //public void setUserRepository(UserRepository userRepository) {
-        // Setter для внедрения зависимости
-        //
-    // this.smsRepository = smsRepository;}
 }
 
